@@ -1,4 +1,4 @@
-local Discord = "https://discord.gg/6y7TpYTBkW"
+local Discord = "https://discord.gg/qaYMff88sn"
 local luoivl = game.PlaceId
 
 local saiduocallgameluon =
